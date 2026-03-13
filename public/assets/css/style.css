@@ -207,7 +207,7 @@ a:hover {
   border: 1px solid var(--border);
   background: var(--bg);
   padding: 20px;
-  margin: 20px 0;
+  margin: 50px 0;
   min-height: 80px;
   position: relative;
 }

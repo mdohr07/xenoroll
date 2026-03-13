@@ -1,0 +1,31 @@
+---
+title: Item Generator
+layout: base.njk
+---
+
+<h1>Item Generator</h1>
+<p class="page-intro">Roll for random sci-fi equipment, weapons, artifacts and more.</p>
+
+<button class="btn" id="btn-roll">[ ROLL ITEM ]</button>
+<p class="hint">— or press <kbd>Space</kbd></p>
+
+<div class="output-box" id="item-output">
+  <span class="output-box-label">&gt; OUTPUT</span>
+
+  <div class="output-row">
+    <span class="output-label">NAME</span>
+    <span class="output-value" id="item-name">—</span>
+  </div>
+
+  <div class="output-row">
+    <span class="output-label">TYPE</span>
+    <span class="output-value" id="item-type">—</span>
+  </div>
+
+  <div class="output-row">
+    <span class="output-label">RARITY</span>
+    <span class="output-value" id="item-rarity">—</span>
+  </div>
+</div>
+
+<script src="/assets/js/generators/items.js"></script>

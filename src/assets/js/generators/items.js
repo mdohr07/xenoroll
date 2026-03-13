@@ -1,8 +1,8 @@
 (function () {
     // ── Load data
     async function loadData() {
-        const res = await fetch('/data/items.json');
-        return res.json;
+        const res = await fetch('/assets/data/items.json');
+        return res.json();
     }
 
     // ── Random rarity pick
@@ -15,7 +15,7 @@
 
             if (roll <= 0) return rarity.name;
         }
-        return rarities[rarities.legth - 1].name;
+        return rarities[rarities.length - 1].name;
     }
 
     // ── Random array element
@@ -27,6 +27,7 @@
     function generateItem(data) {
         const type      = pick(data.types);
         const rarity    = pickRarity(data.rarity);
+        console.log("ℹ️", type, rarity, data.names[type]);
         const name      = pick(data.names[type][rarity]);
         return { name, type, rarity };
     }
@@ -69,7 +70,7 @@
 
         // keyboard shortcut: spacebar
         document.addEventListener('keydown', (e) => {
-            if (e.code === 'space') {
+            if (e.code === 'Space') {
                 if (document.activeElement === document.body || document.activeElement === btn) {
                     e.preventDefault();
                     render(generateItem(data));

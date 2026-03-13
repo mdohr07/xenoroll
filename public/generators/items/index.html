@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Item Generator | XENOROLL</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="header-prompt">root@xenoroll:~$</span>
+    <span class="header-title">XENOROLL</span>
+    <span class="header-sub">// sci-fi rpg generator suite</span>
+  </header>
+
+  <div class="layout">
+
+    <nav class="sidebar">
+      <p class="sidebar-label">[ GENERATORS ]</p>
+      <ul>
+        <li><a href="/">~ home</a></li>
+        <li class="nav-section">-- items --</li>
+        <li><a href="/generators/items/">item generator</a></li>
+        <li class="nav-section">-- coming soon --</li>
+        <li class="nav-disabled">alien generator</li>
+        <li class="nav-disabled">planet generator</li>
+        <li class="nav-disabled">mission generator</li>
+      </ul>
+    </nav>
+
+    <main class="main-content">
+      <div class="content-inner">
+        
+<h1>Item Generator</h1>
+<p class="page-intro">Roll for random sci-fi equipment, weapons, artifacts and more.</p>
+
+<button class="btn" id="btn-roll">[ ROLL ITEM ]</button>
+<p class="hint">— or press <kbd>Space</kbd></p>
+
+<div class="output-box" id="item-output">
+  <span class="output-box-label">&gt; OUTPUT</span>
+
+  <div class="output-row">
+    <span class="output-label">NAME</span>
+    <span class="output-value" id="item-name">—</span>
+  </div>
+
+  <div class="output-row">
+    <span class="output-label">TYPE</span>
+    <span class="output-value" id="item-type">—</span>
+  </div>
+
+  <div class="output-row">
+    <span class="output-label">RARITY</span>
+    <span class="output-value" id="item-rarity">—</span>
+  </div>
+</div>
+
+<script src="/assets/js/generators/items.js"></script>
+
+      </div>
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <span>XENOROLL v0.1.0</span>
+    <span class="footer-sep">//</span>
+    <span>roll the dice. explore the void.</span>
+    <span class="footer-sep">//</span>
+    <span class="blink">▮</span>
+  </footer>
+
+</body>
+</html>
