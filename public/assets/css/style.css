@@ -1,0 +1,337 @@
+/* ============================================
+   XENOROLL — Terminal Style
+   Amber on Black
+   ============================================ */
+
+:root {
+  --bg:         #111111;
+  --bg-hover:   #1a1400;
+  --amber:      #ffb000;
+  --amber-dim:  #a87000;
+  --amber-glow: #ffcc5588;
+  --border:     #3a2800;
+  --text:       #ff9900;
+  --text-dim:   #7a5500;
+  --font:       'Courier New', Courier, monospace;
+  --header-h:   48px;
+  --footer-h:   36px;
+  --sidebar-w:  220px;
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ── Scanline overlay ── */
+body::after {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0,0,0,0.08) 2px,
+    rgba(0,0,0,0.08) 4px
+  );
+  z-index: 999;
+}
+
+/* ── Header ── */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--header-h);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+  z-index: 100;
+}
+
+.header-prompt {
+  color: var(--amber-dim);
+  font-size: 12px;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.25em;
+  text-shadow: 0 0 12px var(--amber-glow);
+}
+
+.header-sub {
+  color: var(--amber-dim);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+}
+
+/* ── Layout ── */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  padding-top: var(--header-h);
+  padding-bottom: var(--footer-h);
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  position: fixed;
+  top: var(--header-h);
+  bottom: var(--footer-h);
+  left: 0;
+  width: var(--sidebar-w);
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+  padding: 20px 0;
+  overflow-y: auto;
+}
+
+.sidebar-label {
+  color: var(--amber-dim);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  padding: 0 16px 10px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 5px 16px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+  transition: background 0.1s, color 0.1s;
+}
+
+.sidebar ul li a:hover {
+  background: var(--bg-hover);
+  color: #ffedb6;
+  text-shadow: 0 0 8px var(--amber-glow);
+}
+
+.sidebar ul li a.active {
+  color: #ffedb6;
+  background: var(--bg-hover);
+  border-left: 2px solid var(--amber);
+}
+
+.nav-section {
+  padding: 10px 16px 4px;
+  color: var(--text-dim);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.nav-disabled {
+  padding: 5px 16px;
+  color: var(--text-dim);
+  font-size: 13px;
+  cursor: not-allowed;
+}
+
+/* ── Main Content ── */
+.main-content {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  padding: 32px 40px;
+  min-height: calc(100vh - var(--header-h) - var(--footer-h));
+}
+
+.content-inner {
+  max-width: 780px;
+}
+
+/* ── Typography ── */
+h1, h2, h3 {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+h1 { font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h2 { font-size: 16px; color: var(--amber-dim); }
+h3 { font-size: 13px; }
+
+p { margin-bottom: 12px; }
+
+a {
+  color: var(--amber);
+  text-decoration: underline dotted;
+}
+
+a:hover {
+  text-shadow: 0 0 8px var(--amber-glow);
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  background: transparent;
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  font-family: var(--font);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.btn:hover {
+  background: var(--amber);
+  color: var(--bg);
+  box-shadow: 0 0 16px var(--amber-glow);
+}
+
+/* ── Output Box (für Generator-Ergebnisse) ── */
+.output-box {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  padding: 20px;
+  margin: 20px 0;
+  min-height: 80px;
+  position: relative;
+}
+
+.output-box::before {
+  content: '> OUTPUT';
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background: var(--bg);
+  padding: 0 6px;
+  font-size: 10px;
+  color: var(--amber-dim);
+  letter-spacing: 0.15em;
+}
+
+.output-line {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.output-label {
+  color: var(--amber-dim);
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+/* ── Footer ── */
+.site-footer {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: var(--footer-h);
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px;
+  font-size: 11px;
+  color: var(--text-dim);
+  z-index: 100;
+}
+
+.footer-sep { color: var(--border); }
+
+/* ── Blink cursor ── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+.blink {
+  animation: blink 1s step-end infinite;
+  color: var(--amber);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); }
+::-webkit-scrollbar-thumb:hover { background: var(--amber-dim); }
+
+/* ============================================
+   XENOROLL — Generator additions
+   ============================================ */
+
+/* ── Page intro ── */
+.page-intro {
+  color: var(--amber-dim);
+  margin-bottom: 20px;
+}
+
+/* ── Keyboard hint ── */
+.hint {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 8px;
+}
+
+kbd {
+  border: 1px solid var(--border);
+  padding: 1px 5px;
+  font-family: var(--font);
+  font-size: 11px;
+  color: var(--amber-dim);
+}
+
+/* ── Output rows ── */
+.output-row {
+  display: flex;
+  gap: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.output-row:last-child {
+  border-bottom: none;
+}
+
+.output-label {
+  color: var(--text-dim);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  min-width: 60px;
+  padding-top: 2px;
+}
+
+.output-value {
+  font-size: 15px;
+  color: var(--text);
+}
+
+/* ── Rarity colours ── */
+.rarity-common    { color: #ffb000; }
+.rarity-uncommon  { color: #5fd4a0; }
+.rarity-rare      { color: #5ab4ff; }
+.rarity-legendary { color: #ff9f43; text-shadow: 0 0 10px #ff9f4388; letter-spacing: 0.05em; }
+
+/* ── Flash animation on re-roll ── */
+@keyframes flash {
+  0%   { opacity: 0.2; }
+  100% { opacity: 1;   }
+}
+
+.output-box.flash {
+  animation: flash 0.2s ease-out;
+}

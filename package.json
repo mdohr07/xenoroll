@@ -1,0 +1,18 @@
+{
+  "name": "xenoroll",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\"",
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "keywords": [],
+  "author": "mdohr07",
+  "license": "ISC",
+  "description": "a test project to try 11ty/eleventy.",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "types": [
+    "Weapon",
+    "Armor",
+    "Tool",
+    "Implant / Cyberware",
+    "Ammo",
+    "Medicine / Stims",
+    "Hacking / Tech",
+    "Mod",
+    "Ship Component",
+    "Food",
+    "Artifact"
+  ],
+
+  "rarity": [
+    { "name": "Common",    "weight": 50 },
+    { "name": "Uncommon",  "weight": 30 },
+    { "name": "Rare",      "weight": 15 },
+    { "name": "Legendary", "weight": 5  }
+  ],
+
+  "names": {
+    "Weapon": {
+      "Common":    ["Slug Pistol", "Stun Baton", "Frag Grenade", "Combat Knife", "Bolt Carbine", "Shock Rod"],
+      "Uncommon":  ["Plasma Cutter Mk.II", "Gauss Rifle", "Sonic Disruptor", "Arc Blade", "Needle Gun", "Void Pistol"],
+      "Rare":      ["Photon Lance", "Neural Disruptor", "Quantum Blade", "Antimatter Sidearm", "Phase Rifle"],
+      "Legendary": ["The Harbinger", "Singularity Cannon", "Epoch Blade", "God-Killer Mk.I"]
+    },
+    "Armor": {
+      "Common":    ["Ballistic Vest", "Hazard Suit", "Riot Helmet", "Scrap Plating", "Thermal Liner"],
+      "Uncommon":  ["Composite Bodysuit", "EMP-Shielded Jacket", "Reactive Plating", "Void Suit Mk.II"],
+      "Rare":      ["Nanoweave Exosuit", "Phase-Shift Cloak", "Adaptive Carapace", "Stealth Mesh Armor"],
+      "Legendary": ["Aegis Protocol Suit", "Wraithform Shroud", "Titan-Class Exoframe"]
+    },
+    "Tool": {
+      "Common":    ["Plasma Torch", "Multidriver", "Grapple Hook", "Emergency Breather", "Survey Drone"],
+      "Uncommon":  ["Portable Fabricator", "Quantum Lockpick", "Breach Charge Mk.III", "Holo-Scanner"],
+      "Rare":      ["Gravity Anchor", "Temporal Drill", "Nanite Repair Kit", "Subspace Mapper"],
+      "Legendary": ["The Keystone Device", "Omnifab Unit Zero", "Architect's Gauntlet"]
+    },
+    "Implant / Cyberware": {
+      "Common":    ["Neural Booster I", "Subdermal Plating", "Retinal HUD", "Reflex Enhancer I", "Pain Damper"],
+      "Uncommon":  ["Cybernetic Arm Mk.II", "Cortex Link", "Adrenal Override", "Deep Lung Filter"],
+      "Rare":      ["Ghost Protocol Chip", "Synaptic Overclocker", "Bone Lace Titanium", "Neuro-Stim Array"],
+      "Legendary": ["The Ascendant Cortex", "Zero-Lag Reflex Web", "Phantom Limb System"]
+    },
+    "Ammo": {
+      "Common":    ["Hollow-Point Rounds", "Standard Plasma Cells", "Flechette Pack", "EMP Slugs", "Incendiary Rounds"],
+      "Uncommon":  ["Void-Tipped Shells", "Armor-Piercing Sabot", "Cryo Capsules", "Smart Rounds Mk.I"],
+      "Rare":      ["Phase-Shift Shells", "Singularity Bolts", "Nanite Payload Rounds"],
+      "Legendary": ["Epoch Rounds", "Antimatter Cartridges"]
+    },
+    "Medicine / Stims": {
+      "Common":    ["Stimpak", "Rad-Flush Tabs", "Coagulant Spray", "Painkiller Patch", "Nutri-Gel Pack"],
+      "Uncommon":  ["Trauma Kit Mk.II", "Combat Stim", "Nano-Bandage Roll", "Focus Serum"],
+      "Rare":      ["Cellular Regenerator", "Synaptic Stabilizer", "Rapid-Heal Injector"],
+      "Legendary": ["Phoenix Serum", "Lazarus Protocol Vial"]
+    },
+    "Hacking / Tech": {
+      "Common":    ["Dataspike", "Signal Jammer", "Cheap Deck", "Port Scanner", "Spoofing Module"],
+      "Uncommon":  ["ICE Breaker v3", "Neural Tap Device", "Ghost Protocol Dongle", "Mesh Infiltrator"],
+      "Rare":      ["Quantum Decryptor", "Zero-Day Exploit Kit", "AI Exploit Shell"],
+      "Legendary": ["The Basilisk Code", "Omnihack Suite", "Wraithware Alpha"]
+    },
+    "Mod": {
+      "Common":    ["Recoil Dampener", "Extended Magazine", "Grip Tape Kit", "Scope Mount", "Heat Sink"],
+      "Uncommon":  ["Smart Targeting Module", "Suppressor Mk.II", "Overcharge Cell", "Plasma Vent"],
+      "Rare":      ["Neural Link Trigger", "Phase Coil Amplifier", "Adaptive Barrel"],
+      "Legendary": ["Singularity Focus Mod", "The Catalyst Chip"]
+    },
+    "Ship Component": {
+      "Common":    ["Coolant Pump", "Hull Patch Kit", "Nav Transponder", "Fuel Injector", "Airlock Seal"],
+      "Uncommon":  ["Stealth Drive Core", "Boost Thruster Mk.II", "Shield Capacitor", "Sensor Array"],
+      "Rare":      ["Void Jump Drive", "Tachyon Reactor Cell", "Cloaking Emitter"],
+      "Legendary": ["Singularity Engine Core", "The Drifter's Heart", "Phase Drive Omega"]
+    },
+    "Food": {
+      "Common":    ["Protein Ration Block", "Synth-Coffee Pouch", "Algae Bar", "Flavoured Nutrient Paste", "Vat-Grown Jerky", "Coffee", "Tea", "Potatoes", "Dried meat", "Pickles"],
+      "Uncommon":  ["Real-Grain Bread Loaf", "Smuggler's Whiskey", "Hydroponic Fruit Pack", "Cryo-Fresh Meal"],
+      "Rare":      ["Authentic Earth Coffee", "Xenofruit Preserve", "Aged Colony Wine"],
+      "Legendary": ["Pre-War Chocolate Bar", "Last Harvest Vintage", "The Final Feast Tin"]
+    },
+    "Artifact": {
+      "Common":    ["Cracked Data Shard", "Corroded Circuit Idol", "Alien Bone Fragment", "Unknown Alloy Disc"],
+      "Uncommon":  ["Resonance Crystal", "Pre-Collapse Memory Core", "Void-Touched Relic", "Glyph-Etched Tablet"],
+      "Rare":      ["Living Metal Shard", "Temporal Echo Device", "Xenolith Orb"],
+      "Legendary": ["The First Signal", "Architect's Core Fragment", "Seed of the Void"]
+    }
+  }
+}

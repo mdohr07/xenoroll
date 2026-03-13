@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title }} | XENOROLL</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="header-prompt">root@xenoroll:~$</span>
+    <span class="header-title">XENOROLL</span>
+    <span class="header-sub">// sci-fi rpg generator suite</span>
+  </header>
+
+  <div class="layout">
+
+    <nav class="sidebar">
+      <p class="sidebar-label">[ GENERATORS ]</p>
+      <ul>
+        <li><a href="/">~ home</a></li>
+        <li class="nav-section">-- items --</li>
+        <li><a href="/generators/items/">item generator</a></li>
+        <li class="nav-section">-- coming soon --</li>
+        <li class="nav-disabled">alien generator</li>
+        <li class="nav-disabled">planet generator</li>
+        <li class="nav-disabled">mission generator</li>
+      </ul>
+    </nav>
+
+    <main class="main-content">
+      <div class="content-inner">
+        {{ content | safe }}
+      </div>
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <span>XENOROLL v0.1.0</span>
+    <span class="footer-sep">//</span>
+    <span>roll the dice. explore the void.</span>
+    <span class="footer-sep">//</span>
+    <span class="blink">▮</span>
+  </footer>
+
+</body>
+</html>
